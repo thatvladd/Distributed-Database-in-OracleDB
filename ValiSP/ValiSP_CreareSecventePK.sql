@@ -1,0 +1,55 @@
+-- Secvente pentru tabelele fragmentate Spania
+CREATE SEQUENCE sec_regiuni_sp
+    INCREMENT BY 2
+    START WITH 1000 
+    NOCYCLE;
+
+CREATE SEQUENCE sec_orase_sp
+    INCREMENT BY 2
+    START WITH 1000 
+    NOCYCLE;
+
+CREATE SEQUENCE sec_adrese_sp
+    INCREMENT BY 2
+    START WITH 1000 
+    NOCYCLE;
+
+CREATE SEQUENCE sec_clienti_sp
+    INCREMENT BY 2
+    START WITH 1000 
+    NOCYCLE;
+
+CREATE SEQUENCE sec_locatii_sp
+    INCREMENT BY 2
+    START WITH 1000 
+    NOCYCLE;
+
+CREATE SEQUENCE sec_magazine_sp
+    INCREMENT BY 2
+    START WITH 1000 
+    NOCYCLE;
+
+CREATE SEQUENCE sec_comenzi_sp
+    INCREMENT BY 2
+    START WITH 1000 
+    NOCYCLE;
+
+CREATE SEQUENCE sec_produse_comenzi_sp
+    INCREMENT BY 2
+    START WITH 1000 
+    NOCYCLE;
+
+CREATE SEQUENCE sec_plati_sp
+    INCREMENT BY 2
+    START WITH 1000 
+    NOCYCLE;
+
+CREATE SEQUENCE sec_facturi_sp
+    INCREMENT BY 2
+    START WITH 1000 
+    NOCYCLE;
+
+CREATE SEQUENCE sec_producatori_magazine_sp
+    INCREMENT BY 2
+    START WITH 1000
+    NOCYCLE;

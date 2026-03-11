@@ -1,0 +1,20 @@
+-- Sinonime pentru tabelele fragmentate Spania (în schema vlad)
+CREATE OR REPLACE SYNONYM vlad.regiuni_sp FOR regiuni_sp@bd_sp;
+CREATE OR REPLACE SYNONYM vlad.orase_sp FOR orase_sp@bd_sp;
+CREATE OR REPLACE SYNONYM vlad.adrese_sp FOR adrese_sp@bd_sp;
+CREATE OR REPLACE SYNONYM vlad.clienti_sp FOR clienti_sp@bd_sp;
+CREATE OR REPLACE SYNONYM vlad.locatii_sp FOR locatii_sp@bd_sp;
+CREATE OR REPLACE SYNONYM vlad.magazine_sp FOR magazine_sp@bd_sp;
+-- CREATE OR REPLACE SYNONYM vlad.producatori_sp FOR producatori_sp@bd_sp;
+CREATE OR REPLACE SYNONYM vlad.producatori_magazine_sp FOR producatori_magazine_sp@bd_sp;
+-- CREATE OR REPLACE SYNONYM vlad.produse_sp FOR produse_sp@bd_sp;
+-- CREATE OR REPLACE SYNONYM vlad.producatori_produse_sp FOR producatori_produse_sp@bd_sp;
+-- CREATE OR REPLACE SYNONYM vlad.categorii_sp FOR categorii_sp@bd_sp;
+-- CREATE OR REPLACE SYNONYM vlad.produse_categorii_sp FOR produse_categorii_sp@bd_sp;
+-- CREATE OR REPLACE SYNONYM vlad.resurse_sp FOR resurse_sp@bd_sp;
+-- CREATE OR REPLACE SYNONYM vlad.livrari_sp FOR livrari_sp@bd_sp;
+CREATE OR REPLACE SYNONYM vlad.comenzi_sp FOR comenzi_sp@bd_sp;
+CREATE OR REPLACE SYNONYM vlad.produse_comenzi_sp FOR produse_comenzi_sp@bd_sp;
+CREATE OR REPLACE SYNONYM vlad.plati_sp FOR plati_sp@bd_sp;
+CREATE OR REPLACE SYNONYM vlad.facturi_sp FOR facturi_sp@bd_sp;
+-- CREATE OR REPLACE SYNONYM vlad.oferte_sp FOR oferte_sp@bd_sp;

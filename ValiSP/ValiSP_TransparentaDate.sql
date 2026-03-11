@@ -1,0 +1,20 @@
+-- Selecturi pentru sinonimele tabelelor fragmentate Spania (în schema vali) -- Transparenta date
+SELECT * FROM vali.regiuni_ro;
+SELECT * FROM vali.orase_ro;
+SELECT * FROM vali.adrese_ro;
+SELECT * FROM vali.clienti_ro;
+SELECT * FROM vali.locatii_ro;
+SELECT * FROM vali.magazine_ro;
+-- SELECT * FROM vali.producatori_ro;
+SELECT * FROM vali.producatori_magazine_ro;
+-- SELECT * FROM vali.produse_ro;
+-- SELECT * FROM vali.producatori_produse_ro;
+-- SELECT * FROM vali.categorii_ro;
+-- SELECT * FROM vali.produse_categorii_ro;
+-- SELECT * FROM vali.resurse_ro;
+-- SELECT * FROM vali.livrari_ro;
+SELECT * FROM vali.comenzi_ro;
+SELECT * FROM vali.produse_comenzi_ro;
+SELECT * FROM vali.plati_ro;
+SELECT * FROM vali.facturi_ro;
+-- SELECT * FROM vali.oferte_ro;

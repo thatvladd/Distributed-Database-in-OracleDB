@@ -1,0 +1,184 @@
+SCOP: 
+magazin agronomic cu produse lactate
+
+DESCRIERE: 
+un magazin agronomic comercializeaza produse lactate de la producatori locali, catre clienti finali.
+Fiecare producator are una sau mai multe categorii de produse pe care le vinde catre magazin. Mai mult, producatorii
+ofera si lista de ingrediente pentru ca orice client sa poata fi informat in achizitionarea produselor sale. Un client final 
+poate face o comanda prin selectarea unei metode pentru livrare si a doua adrese: de livrare si de facturare.
+Imediat dupa efectuarea unei plati, comanda este procesata si clientul primeste o factura electronica. In functie de suma pe care 
+ar urma sa o plateasca se va aplica o reducere in procente care este menita sa sporeasca vanzarile. Daca clientul
+se afla intr-o alta regiune decat cea a magazinului de la care vrea sa cumpere, trebuie sa plateasca taxe care
+sa asigure calitatea produselor transportate pe distante mai lungi.  
+
+RELATII:
+
+1. MAGAZIN - LOCATIE
+cate magazine pot exista intr o locatie? multe!
+in cate locatii poate fi un magazin? una!
+cate magazine trebuie sa existe intr-o locatie? zero!
+in cate locatii trebuie sa fie un magazin? minim una!
+
+2. MAGAZIN - PRODUCATOR
+cate magazine pot avea producatori? multe!
+cati producatori pot face parteneriat cu un magazin? multi!
+cate magazine trebuie sa aiba producatori? minim unul
+cati producatori trebuie sa faca parteneriat cu un magazin? zero!
+
+3. MAGAZIN - COMENZI
+cate magazine pot avea o comanda? maxim unul!
+cate comenzi poate avea un magazin? multe
+cate magazine trebuie sa aiba o comanda? zero!
+cate comenzi trebuie sa aiba un magazin? zero!
+
+4. PRODUCATOR - PRODUS
+cati producatori pot vinde produse? multi
+cate produse poate vinde un producator? multe
+cati producatori trebuie sa vanda produse? zero
+cate produse trebuie sa vanda un producator? minim unul
+
+5. PRODUS - CATEGORIE
+cate produse pot face parte dintr o categorie? multe
+cate categorii poate avea un produs? multe
+cate produse trebuie sa faca parte dintr o categorie? minim unul
+cate categorii trebuie sa aiba un produs? minim una
+
+6. PRODUS - COMANDA
+cate produse pot fi asociate aceleiasi comenzi? multe
+cate comenzi pot contine acelasi produs? multe
+cate produse trebuie sa fie asociate aceleiasi comenzi? minim unul
+cate comenzi trebuie sa contina acelasi produs? una 
+
+7. COMANDA - PLATA
+cate comenzi poate avea o plata? una
+cate plati pot fi facute pentru o comanda? una
+cate comenzi trebuie sa aiba o plata? una
+cate plati trebuie facute pentru o comanda? una
+
+8. COMANDA - FACTURA
+cate comenzi pot avea o factura? una
+cate facturi pot apartine de o comanda? una
+cate comenzi trebuie sa aiba o factura? una
+cate facturi trebuie sa aiba o comanda? una 
+
+9. COMANDA - LIVRARE
+cate comenzi pot fi asociate unei livrari? maxim una!
+cate livrari pot fi facute pentru o comanda? maxim una!
+cate comenzi trebuie sa fie asociate unei livrari? una
+cate livrari trebuie sa fie facute pentru o comanda? una
+
+10. CLIENT - ADRESA 
+cati clienti pot avea aceeasi adresa? maxim unul
+cate adrese pot apartine de un client? multe
+cati clienti trebuie sa aiba aceeasi adresa? zero
+cate adrese trebuie sa apartina de un client? zero
+
+11. CLIENT - COMANDA 
+cati clienti pot fi asociati aceleiasi comanzi? maxim unul
+cate comenzi pot fi facute de un client? multe
+cati clienti trebuie sa fie asociati unei comenzi? unul
+cate comenzi trebuie sa apartina de un client? zero
+
+12. COMANDA - OFERTA
+cate comenzi pot avea o oferta? multe
+cate oferte pot fi asociate unei comenzi? maxim una
+cate comenzi trebuie sa aiba o oferta? zero
+cate oferte trebuie sa fie asociate unei comenzi? zero
+
+13. ADRESA - ORAS
+cate adrese pot fi intr-un oras? multe
+cate orase pot contine aceeasi adresa? maxim unul
+cate adrese trebuie sa fie intr-un oras? zero
+cate orase trebuie sa contina aceeasi adresa? una
+
+14. ORAS - REGIUNE
+cate orase pot fi intr-o regiune? multe
+cate regiuni pot contine acelasi oras? maxim una
+cate orase trebuie sa fie intr-o regiune? zero
+cate regiuni trebuie sa contina acelasi oras? una
+
+15. PRODUS - RESURSA
+cate produse pot avea aceeasi resursa? maxim unul
+cate resurse pot fi asociate unui produs? multe
+cate produse trebuie sa aiba resurse? zero
+cate resurse trebuie sa fie asociate unui produs? zero
+
+16. LOCATIE - ORAS
+cate locatii pot fi intr-un oras? multe
+cate orase pot contine aceeasi locatie? maxim unul
+cate locatii trebuie sa fie intr-un oras? zero
+cate orase trebuie sa contina aceeasi locatie? una
+
+-----------------------------------s---------------------
+
+17. PRODUS - ITEM
+cate produse pot fi si item? multe
+cati itemi pot si produs? multe
+cate produse trebuie sa fie si item? zero
+cati itemi trebuie sa fie si produs? zero
+
+18. ITEM - COMANDA
+cati itemi pot fi parte dintr-o comanda?multi
+cate comezni pot contine acelasi item? multe
+cati itemi trebuie sa faca parte dintr-o comanda?cel putin unul
+cate comenzi trebuie sa contina acelasi item? zero
+
+======================================================================
+
+Warehouse star schema:
+
+Subiecte de interes: 
+-  analiza totala a vanzarilor in functie de: 
+    1. regiune
+    2. gen
+    3. perioada din saptamana: zi_saptamana/zi_sfarsit_saptamana
+    4. metoda de livrare
+    5. grupe de varsta ale utilizatorilor
+    6. magazin
+-  analiza produselor in functie de:
+    1. cel mai vandut produs
+    2. categoria de produse raportat la regiune
+    3. cel mai apreciat producator
+    4. gramaj
+    5. pret
+    6. data de expirare  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

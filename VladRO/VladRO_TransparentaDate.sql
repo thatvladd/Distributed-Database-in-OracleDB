@@ -1,0 +1,20 @@
+-- Selecturi pentru sinonimele tabelelor fragmentate Spania (în schema vlad)
+SELECT * FROM vlad.regiuni_sp;
+SELECT * FROM vlad.orase_sp;
+SELECT * FROM vlad.adrese_sp;
+SELECT * FROM vlad.clienti_sp;
+SELECT * FROM vlad.locatii_sp;
+SELECT * FROM vlad.magazine_sp;
+-- SELECT * FROM vlad.producatori_sp;
+SELECT * FROM vlad.producatori_magazine_sp;
+-- SELECT * FROM vlad.produse_sp;
+-- SELECT * FROM vlad.producatori_produse_sp;
+-- SELECT * FROM vlad.categorii_sp;
+-- SELECT * FROM vlad.produse_categorii_sp;
+-- SELECT * FROM vlad.resurse_sp;
+-- SELECT * FROM vlad.livrari_sp;
+SELECT * FROM vlad.comenzi_sp;
+SELECT * FROM vlad.produse_comenzi_sp;
+SELECT * FROM vlad.plati_sp;
+SELECT * FROM vlad.facturi_sp;
+-- SELECT * FROM vlad.oferte_sp;

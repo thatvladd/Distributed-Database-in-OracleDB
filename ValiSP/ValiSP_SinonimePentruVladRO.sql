@@ -1,0 +1,20 @@
+-- Sinonime pentru tabelele fragmentate Spania (în schema vlad)
+CREATE OR REPLACE SYNONYM vali.regiuni_ro FOR regiuni_ro@bd_ro;
+CREATE OR REPLACE SYNONYM vali.orase_ro FOR orase_ro@bd_ro;
+CREATE OR REPLACE SYNONYM vali.adrese_ro FOR adrese_ro@bd_ro;
+CREATE OR REPLACE SYNONYM vali.clienti_ro FOR clienti_ro@bd_ro;
+CREATE OR REPLACE SYNONYM vali.locatii_ro FOR locatii_ro@bd_ro;
+CREATE OR REPLACE SYNONYM vali.magazine_ro FOR magazine_ro@bd_ro;
+-- CREATE OR REPLACE SYNONYM vali.producatori_ro FOR producatori_ro@bd_ro;
+CREATE OR REPLACE SYNONYM vali.producatori_magazine_ro FOR producatori_magazine_ro@bd_ro;
+-- CREATE OR REPLACE SYNONYM vali.produse_ro FOR produse_ro@bd_ro;
+-- CREATE OR REPLACE SYNONYM vali.producatori_produse_ro FOR producatori_produse_ro@bd_ro;
+-- CREATE OR REPLACE SYNONYM vali.categorii_ro FOR categorii_ro@bd_ro;
+-- CREATE OR REPLACE SYNONYM vali.produse_categorii_ro FOR produse_categorii_ro@bd_ro;
+-- CREATE OR REPLACE SYNONYM vali.resurse_ro FOR resurse_ro@bd_ro;
+-- CREATE OR REPLACE SYNONYM vali.livrari_ro FOR livrari_ro@bd_ro;
+CREATE OR REPLACE SYNONYM vali.comenzi_ro FOR comenzi_ro@bd_ro;
+CREATE OR REPLACE SYNONYM vali.produse_comenzi_ro FOR produse_comenzi_ro@bd_ro;
+CREATE OR REPLACE SYNONYM vali.plati_ro FOR plati_ro@bd_ro;
+CREATE OR REPLACE SYNONYM vali.facturi_ro FOR facturi_ro@bd_ro;
+-- CREATE OR REPLACE SYNONYM vali.oferte_ro FOR oferte_ro@bd_ro;
